@@ -1,0 +1,21 @@
+# Watermelon Life Insurance - Test Automation Suite
+# Python Dependencies
+
+# Web Automation
+playwright==1.45.0
+
+# Excel Integration (Windows)
+xlwings==0.35.0
+openpyxl==3.11.0
+
+# PDF Processing
+pypdf==4.3.1
+
+# PDF Generation & Reporting
+reportlab==4.2.5
+
+# API Communication
+requests==2.32.3
+
+# Core Python (built-in, listed for reference)
+# os, re, json, time, shutil, csv, tempfile, pathlib, datetime
